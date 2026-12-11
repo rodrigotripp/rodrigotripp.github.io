@@ -34,15 +34,11 @@ export default defineConfig({
   projectId: '9kzufcna',
   dataset: 'production',
 
-  plugins: [
-    structureTool({structure}),
-    visionTool(),
-  ],
+  plugins: [structureTool({structure}), visionTool()],
 
   schema: {
     types: schemaTypes,
     // Hide singleton types from the global "New document" menu
-    templates: (templates) =>
-      templates.filter(({schemaType}) => !singletonTypes.has(schemaType)),
+    templates: (templates) => templates.filter(({schemaType}) => !singletonTypes.has(schemaType)),
   },
 })

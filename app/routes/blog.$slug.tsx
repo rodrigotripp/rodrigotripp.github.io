@@ -31,7 +31,7 @@ export default function BlogPostPage() {
           <p className="opacity-60 text-sm italic mb-6">{publishedAt}</p>
         )}
         {post.content && (
-          <div className="blog-content prose max-w-none">
+          <div className="blog-content">
             <PortableText value={post.content} />
           </div>
         )}

@@ -19,14 +19,15 @@ app/
   root.tsx           # HTML shell, global layout
   routes.ts          # Route definitions
   routes/
-    _layout.tsx      # Shared sidebar layout + siteSettings loader
+    _layout.tsx      # Shared header/footer layout + siteSettings loader
     home.tsx
     about.tsx        # Work experience + skills
     blog.tsx
     blog.$slug.tsx   # Dynamic blog post pages
     music.tsx
-  components/        # Shared UI components
+  components/        # Shared UI (SiteHeader, SiteFooter, PageCard, Panel, TagList)
   lib/sanity.ts      # Sanity client
+  lib/site.ts        # Default social links and nav links
   types/api.ts       # TypeScript types
 
 studio/              # Sanity Studio (content management)
